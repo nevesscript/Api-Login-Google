@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login {
+    background: #151515;
+    padding: 40px;
+    border: 1px solid #303030;
+    border-radius: 16px;
+    text-align: center;
+    width: 350px;
+    max-width: 90%;
+}
+
+.login p {
+    color: #aaa;
+    margin: 20px 0;
+}
+
+.g_id_signin {
+    display: flex;
+    justify-content: center;
+}

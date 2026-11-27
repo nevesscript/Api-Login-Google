@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login com Google</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Importa a biblioteca de login do Google -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+
+</head>
+<body>
+
+    <main class="login">
+
+        <h1>Bem-vindo!</h1>
+        <p>Entre com sua conta Google</p>
+
+        <!-- Configura a autenticação do Google -->
+        <div id="g_id_onload"
+            data-client_id="SEU_GOOGLE_CLIENT_ID"
+            data-callback="loginGoogle"
+            data-auto_prompt="false">
+        </div>
+
+        <!-- Cria o botão oficial do Google -->
+        <div class="g_id_signin"
+            data-type="standard"
+            data-theme="outline"
+            data-size="large">
+        </div>
+
+        <!-- Exibe o resultado da autenticação -->
+        <p id="mensagem"></p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
